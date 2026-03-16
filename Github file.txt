@@ -4,13 +4,15 @@ Key Characteristics of a Bootcamp
 
  Short duration: usually a few days to a few months
 
-Very intensive: many hours of training each day
+Very intensive: many hours of training day
 
 Practical and hands-on: focused on real tasks or projects
 
-Goal-oriented: designed to help participants gain a specific skill quickly
+Goal-oriented: designed to help participants gain a skill quickly
 
 Examples
+
+I would like to try how I can add the line
 
 Coding bootcamp: learning programming in 8–12 weeks
 
